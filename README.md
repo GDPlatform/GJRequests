@@ -1,7 +1,5 @@
 # gjrequest.js
 
-![Title](/cdn/title.svg)
-
 ## 🇺🇸 English (U.S.)
 
 > A lightweight Node.js SDK for interacting with the **Geometry Dash API** (GDPlatform-powered).
