@@ -8,6 +8,7 @@
 * Available Java Versions: 7 / 8 / 10
 
 ### JavaScript Branch
+![](/status/yellow.svg) Special Language
 
 * [Click to See Branch](https://github.com/GDPlatform/GJRequests/tree/javascript)
 * Server-Side only
