@@ -1,4 +1,4 @@
-# ![Icon](/cdn/icon.svg) GJRequests
+# ![Icon](/cdn/ic.svg) GJRequests
 
 ![Title](/cdn/title.svg)
 
