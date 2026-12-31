@@ -12,6 +12,11 @@
 * [Click to See Branch](https://github.com/GDPlatform/GJRequests/tree/javascript)
 * Server-Side only
 
+Used for:
+- Discord.js
+- Verification
+- VPS & 24/2 Server
+
 ### C++ Branch
 
 * [Click to See Branch](https://github.com/GDPlatform/GJRequests/tree/cpp)
