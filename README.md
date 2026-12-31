@@ -1,6 +1,6 @@
 # gjrequest.js
 
-![](/cdn/title.svg)
+![Title](/cdn/title.svg)
 
 ## 🇺🇸 English (U.S.)
 
