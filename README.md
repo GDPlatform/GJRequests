@@ -1,5 +1,7 @@
 # GJRequests
 
+![Title](/cdn/title.svg)
+
 ## Select a Language for GJRequests
 
 ### Java Branch
